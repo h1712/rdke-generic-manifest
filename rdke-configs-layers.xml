@@ -2,7 +2,6 @@
 <manifest>
     <yocto version="wrynose" />
     <remote fetch="https://github.com/rdkcentral" name="rdkcentral" review="https://github.com/rdkcentral"/>
-    <remote fetch="https://github.com/h1712" name="h1712" />
     
     <project groups="configs" name="rdke-stb-config" path="profile" remote="rdkcentral" revision="refs/tags/1.0.0">
         <annotation name="MANIFEST_EXPORT_PATH" value="MANIFEST_PATH_PROFILE_CONFIG"/>
